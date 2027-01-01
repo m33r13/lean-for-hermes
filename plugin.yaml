@@ -1,0 +1,5 @@
+name: lean
+version: 0.1.0-alpha.1
+description: Hermes Lean · Let the model choose skills on demand for this chat. Use /lean or the desktop toggle.
+author: Hermes Lean contributors
+provides_hooks: [pre_llm_call]
